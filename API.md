@@ -1,4 +1,4 @@
-### 3.1 Overview
+### API
 
 The script supports both APIs:
 - The Classic API (deprecated, will be removed soon)
