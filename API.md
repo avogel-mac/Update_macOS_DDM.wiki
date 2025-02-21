@@ -16,9 +16,12 @@ This script relies on the new Jamf Pro API Roles and Clients. For the creation o
 
 The required authorizations can be found in the current documentation. Please compare these with: [Privileges and Deprecations](https://developer.jamf.com/jamf-pro/docs/privileges-and-deprecations)
 
-To use the script, the following authorizations are required, for example.
+To use the script, the following authorizations are required
 
-![](https://github.com/avogel-mac/Update_macOS_DDM/blob/main/Pictures/API-User-Roles.png?raw=true)
+* Read Computers
+* Send Computer Remote Command to Download and Install OS X Update
+* Read Managed Software Updates
+* Create Managed Software Updates
 
 
 The text that is displayed to the user is also distributed via the configuration profile. Examples of the texts can be found here: [link to the examples](https://github.com/avogel-mac/Update_macOS_DDM/blob/main/Examples_for_the_texts.txt).
