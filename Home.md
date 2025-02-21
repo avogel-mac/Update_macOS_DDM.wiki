@@ -13,9 +13,7 @@ Welcome to the **Create DDM Software Update Plan** wiki! This script helps autom
 5. [Configuration](#configuration)  
 6. [Script Parameters](#script-parameters)  
 7. [Script Flow](#script-flow)  
-8. [Usage Examples](#usage-examples)  
-9. [User Prompts & Dialogs](#user-prompts--dialogs)  
-10. [Logging & Log Rotation](#logging--log-rotation)
+
 
 ---
 
