@@ -170,7 +170,6 @@ Once deployed, the profile will create the following file on the Mac:
 - **scriptLog**: Path to the log file (default: `/var/log/it.next.macOS.Update.log`)
 
 ### Messanges
-> *(Typo in key name, but accepted by the script)*  
 - **StandardUpdatePrompt**: The main text displayed in SwiftDialog, supporting placeholders like `%REAL_NAME%`  
 - **MaxMessageTime**: How many seconds the dialog remains open before auto-close (default: `300`)  
 - **InstallButtonLabel**: Text for the “Install” button  
